@@ -94,9 +94,3 @@ ALTER TABLE Aviacao.Voo NOCHECK CONSTRAINT ch_origem_destino;
 ALTER TABLE Aviacao.Voo WITH CHECK CHECK CONSTRAINT ch_origem_destino;
 -- sem verificação de qualidade dos dados existentes:
 ALTER TABLE Aviacao.Voo CHECK CONSTRAINT ch_origem_destino;
-
-CREATE TABLE companhia(
-    codigo  VARCHAR(10) NOT NULL,
-    nome    VARCHAR(10) NOT NULL,
-    conveniencia VARCHAR(10) NOT NULL,
-)
